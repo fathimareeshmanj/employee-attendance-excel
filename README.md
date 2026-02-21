@@ -29,6 +29,9 @@ Automate monthly attendance summaries and reduce manual reporting effort.
 
  <img width="1895" height="674" alt="Screenshot 2026-02-21 164850" src="https://github.com/user-attachments/assets/1ebce77b-d4e8-4fe0-955b-f193b867708d" />
 
+ <img width="1884" height="716" alt="Screenshot 2026-02-21 170017" src="https://github.com/user-attachments/assets/55bee20a-266c-4c00-864a-4b9aa439822e" />
+
+
 
 A Pivot Table in Excel is a powerful tool used to summarize, analyze, and reorganize large datasets quickly without changing the original data.
 
@@ -53,7 +56,7 @@ No complex formulas needed
 
 Easy to update and modify
 
-👉 Commonly used in HR, finance, sales, and data analytics dashboards.
+ Commonly used in HR, finance, sales, and data analytics dashboards.
 
  **Tools & Features Used**
 
